@@ -1,0 +1,4 @@
+[30-Nov-2025 18:53:40 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function obtener_nombre_usuario() in /home/landscap/vip.arteylogica.com/includes/menu.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/landscap/vip.arteylogica.com/includes/menu.php on line 4
